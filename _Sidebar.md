@@ -1,1 +1,1 @@
-hello
+hello this is a sidebar
