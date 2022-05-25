@@ -1,3 +1,5 @@
+# Setting the default URL
+
 Asobi works a little different than other browser applications due to the minimalistic UI.
 
 This UI completely removed the URL bar from the browser and instead uses a parameter called the `Default URL`.
