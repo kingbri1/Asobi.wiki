@@ -1,8 +1,8 @@
+Asobi works a little different than other browser applications due to the minimalistic UI. Here are some tips on getting started with browsing your favorite PWAs.
+
 # Setting the default URL
 
-Asobi works a little different than other browser applications due to the minimalistic UI.
-
-This UI completely removed the URL bar from the browser and instead uses a parameter called the `Default URL`.
+The minimalistic UI involves completely removing the URL bar from the browser and instead uses a parameter called the `Default URL`.
 
 This URL is loaded whenever the app opens from a "cold start" with no other parameters.
 
